@@ -73,7 +73,7 @@ shopadmin/
 
 Add your deployed URL here:
 
-`____________________________________________________________`
+`_https://e-commerce-front-end-tau.vercel.app/_`
 
 ## Deployment
 
